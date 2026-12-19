@@ -1,5 +1,5 @@
 # BloodXmas
 
-![Christmas tree](assets/christmas-tree.png)
+![Theme graphic](assets/theme.svg)
 
-## This game was created for libGDX game jam 23.
+A festive libGDX game project with a Christmas-themed arcade atmosphere.
